@@ -1,0 +1,16 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Allure
+allure-results/
+
+# Logs
+*.log
+
+# MacOS
+.DS_Store
+._*
